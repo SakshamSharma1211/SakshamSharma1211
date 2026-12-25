@@ -25,17 +25,17 @@
   <g transform="translate(82, 118)">
     <circle r="46" stroke="#1e293b" stroke-width="8" fill="none"/>
     <circle r="46" stroke="url(#ringG)" stroke-width="8" stroke-linecap="round" fill="none"
-      transform="rotate(-90)" stroke-dasharray="193 289">
-      <animate attributeName="stroke-dasharray" values="0 289;193 289" dur="1.6s" fill="freeze"/>
+      transform="rotate(-90)" stroke-dasharray="196 289">
+      <animate attributeName="stroke-dasharray" values="0 289;196 289" dur="1.6s" fill="freeze"/>
     </circle>
-    <text x="0" y="3" text-anchor="middle" class="big">134</text>
+    <text x="0" y="3" text-anchor="middle" class="big">136</text>
     <text x="0" y="21" text-anchor="middle" class="sub">YEAR CONTS</text>
   </g>
 
   <!-- Stats rows -->
   <g transform="translate(168, 66)">
     <text x="0" y="0" class="lbl">Total Commits</text>
-    <text x="242" y="0" text-anchor="end" class="val">123</text>
+    <text x="242" y="0" text-anchor="end" class="val">124</text>
     <rect x="0" y="8" width="242" height="4" rx="2" fill="#1e293b"/>
     <rect x="0" y="8" width="195" height="4" rx="2" fill="#00f0ff">
       <animate attributeName="width" values="0;195" dur="1.2s" fill="freeze"/>
@@ -49,10 +49,10 @@
     </rect>
 
     <text x="0" y="68" class="lbl">Repositories (Owned)</text>
-    <text x="242" y="68" text-anchor="end" class="val">8</text>
+    <text x="242" y="68" text-anchor="end" class="val">6</text>
     <rect x="0" y="76" width="242" height="4" rx="2" fill="#1e293b"/>
-    <rect x="0" y="76" width="128" height="4" rx="2" fill="#34d399">
-      <animate attributeName="width" values="0;128" dur="1.6s" fill="freeze"/>
+    <rect x="0" y="76" width="96" height="4" rx="2" fill="#34d399">
+      <animate attributeName="width" values="0;96" dur="1.6s" fill="freeze"/>
     </rect>
 
     <text x="0" y="102" class="lbl">PRs / Issues / Stars</text>
