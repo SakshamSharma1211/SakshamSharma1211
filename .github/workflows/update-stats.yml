@@ -10,6 +10,10 @@ on:
     paths:
       - "scripts/update_dashboard.py"
 
+concurrency:
+  group: profile-main-push
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -36,4 +40,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/stats-card.svg assets/languages-card.svg assets/activity-wave.svg
-          git diff --cached --quiet || (git commit -m "chore: refresh live GitHub telemetry SVGs" && git push)
+          git diff --cached --quiet || (git commit -m "chore: refresh live GitHub telemetry SVGs" && git pull --rebase origin main && git push)
