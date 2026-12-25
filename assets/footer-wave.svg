@@ -1,0 +1,27 @@
+<svg width="900" height="115" viewBox="0 0 900 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect width="900" height="115" rx="18"/>
+    </clipPath>
+    <style>
+      .f { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 13px; font-weight: 600; }
+    </style>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="900" height="115" fill="#05050a"/>
+    <path fill="url(#waveGrad)">
+      <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+        values="M0 55 Q 225 18 450 55 T 900 55 L 900 115 L 0 115 Z;
+                M0 55 Q 225 88 450 48 T 900 58 L 900 115 L 0 115 Z;
+                M0 55 Q 225 18 450 55 T 900 55 L 900 115 L 0 115 Z"/>
+    </path>
+    <text x="450" y="92" text-anchor="middle" fill="#e2e8f0" class="f">
+      Crafted by Saksham Sharma · Jaipur, India · Always building something real
+    </text>
+  </g>
+</svg>

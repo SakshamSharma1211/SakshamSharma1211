@@ -1,0 +1,25 @@
+<svg width="900" height="150" viewBox="0 0 900 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveArea" x1="0" y1="40" x2="0" y2="125" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="waveStroke" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="60%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <style>
+      .h { font-family: system-ui, -apple-system, sans-serif; font-weight: 700; font-size: 14px; fill: #ffffff; }
+      .m { font-family: ui-monospace, Consolas, monospace; font-size: 10px; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="148" rx="16" fill="#060812" stroke="#00f0ff" stroke-opacity="0.28" stroke-width="1.2"/>
+  <text x="24" y="26" class="h">26-Week Contribution Pulse</text>
+  <text x="876" y="26" text-anchor="end" class="m">Peak: 71 commits / week</text>
+
+  <path d="M 36,122 L 36.0,122.0 L 69.1,122.0 L 102.2,122.0 L 135.4,122.0 L 168.5,122.0 L 201.6,118.7 L 234.7,122.0 L 267.8,118.7 L 301.0,122.0 L 334.1,122.0 L 367.2,122.0 L 400.3,122.0 L 433.4,100.0 L 466.6,122.0 L 499.7,122.0 L 532.8,122.0 L 565.9,122.0 L 599.0,122.0 L 632.2,122.0 L 665.3,122.0 L 698.4,122.0 L 731.5,122.0 L 764.6,122.0 L 797.8,122.0 L 830.9,44.0 L 864.0,83.5 L 864,122 Z" fill="url(#waveArea)"/>
+  <path d="M 36.0,122.0 L 69.1,122.0 L 102.2,122.0 L 135.4,122.0 L 168.5,122.0 L 201.6,118.7 L 234.7,122.0 L 267.8,118.7 L 301.0,122.0 L 334.1,122.0 L 367.2,122.0 L 400.3,122.0 L 433.4,100.0 L 466.6,122.0 L 499.7,122.0 L 532.8,122.0 L 565.9,122.0 L 599.0,122.0 L 632.2,122.0 L 665.3,122.0 L 698.4,122.0 L 731.5,122.0 L 764.6,122.0 L 797.8,122.0 L 830.9,44.0 L 864.0,83.5" stroke="url(#waveStroke)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="201.6" cy="118.7" r="3.5" fill="#00f0ff"><animate attributeName="r" values="3;5;3" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="267.8" cy="118.7" r="3.5" fill="#00f0ff"><animate attributeName="r" values="3;5;3" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="433.4" cy="100.0" r="3.5" fill="#00f0ff"><animate attributeName="r" values="3;5;3" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="830.9" cy="44.0" r="3.5" fill="#00f0ff"><animate attributeName="r" values="3;5;3" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="864.0" cy="83.5" r="3.5" fill="#00f0ff"><animate attributeName="r" values="3;5;3" dur="2.6s" repeatCount="indefinite"/></circle>
+</svg>

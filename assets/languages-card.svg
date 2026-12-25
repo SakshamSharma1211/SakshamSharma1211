@@ -1,0 +1,21 @@
+<svg width="435" height="215" viewBox="0 0 435 215" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lgBg" x1="0" y1="0" x2="435" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060812"/>
+      <stop offset="100%" stop-color="#0e091b"/>
+    </linearGradient>
+    <style>
+      .h { font-family: system-ui, -apple-system, sans-serif; font-weight: 700; font-size: 16px; }
+      .lbl { font-family: system-ui, -apple-system, sans-serif; font-size: 12.5px; fill: #cbd5e1; }
+      .val { font-family: ui-monospace, Consolas, monospace; font-size: 12px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-family: ui-monospace, Consolas, monospace; font-size: 9.5px; fill: #a855f7; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="433" height="213" rx="16" fill="url(#lgBg)" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="22" y="30" fill="#ffffff" class="h">Top Languages</text>
+  <text x="413" y="30" text-anchor="end" class="sub">REAL REPO BYTES</text>
+
+  <rect x="22.0" y="48" width="119.4" height="9" rx="2" fill="#00f0ff"/><rect x="141.4" y="48" width="109.7" height="9" rx="2" fill="#fbbf24"/><rect x="251.1" y="48" width="76.3" height="9" rx="2" fill="#fb7185"/><rect x="327.3" y="48" width="45.4" height="9" rx="2" fill="#38bdf8"/><rect x="372.7" y="48" width="35.1" height="9" rx="2" fill="#a855f7"/>
+  <circle cx="28" cy="80" r="4.5" fill="#00f0ff"/><text x="42" y="84" class="lbl">Python</text><rect x="172" y="76" width="185" height="6" rx="3" fill="#1e293b"/><rect x="172" y="76" width="56.5" height="6" rx="3" fill="#00f0ff"><animate attributeName="width" values="0;56.5" dur="1.0s" fill="freeze"/></rect><text x="413" y="84" text-anchor="end" class="val">30.5%</text><circle cx="28" cy="104" r="4.5" fill="#fbbf24"/><text x="42" y="108" class="lbl">JavaScript</text><rect x="172" y="100" width="185" height="6" rx="3" fill="#1e293b"/><rect x="172" y="100" width="51.9" height="6" rx="3" fill="#fbbf24"><animate attributeName="width" values="0;51.9" dur="1.2s" fill="freeze"/></rect><text x="413" y="108" text-anchor="end" class="val">28.0%</text><circle cx="28" cy="128" r="4.5" fill="#fb7185"/><text x="42" y="132" class="lbl">HTML</text><rect x="172" y="124" width="185" height="6" rx="3" fill="#1e293b"/><rect x="172" y="124" width="36.1" height="6" rx="3" fill="#fb7185"><animate attributeName="width" values="0;36.1" dur="1.4s" fill="freeze"/></rect><text x="413" y="132" text-anchor="end" class="val">19.5%</text><circle cx="28" cy="152" r="4.5" fill="#38bdf8"/><text x="42" y="156" class="lbl">TypeScript</text><rect x="172" y="148" width="185" height="6" rx="3" fill="#1e293b"/><rect x="172" y="148" width="21.5" height="6" rx="3" fill="#38bdf8"><animate attributeName="width" values="0;21.5" dur="1.6s" fill="freeze"/></rect><text x="413" y="156" text-anchor="end" class="val">11.6%</text><circle cx="28" cy="176" r="4.5" fill="#a855f7"/><text x="42" y="180" class="lbl">CSS</text><rect x="172" y="172" width="185" height="6" rx="3" fill="#1e293b"/><rect x="172" y="172" width="16.6" height="6" rx="3" fill="#a855f7"><animate attributeName="width" values="0;16.6" dur="1.8s" fill="freeze"/></rect><text x="413" y="180" text-anchor="end" class="val">9.0%</text>
+</svg>
